@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<style>
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.dropdown{
+    position: relative;
+    width: 200px;
+}
+.select{
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0,0.4);
+    padding: 5px;
+    position: relative;
+    cursor: pointer;
+}
+.select i{
+    position: absolute;
+    right: 10px;
+}
+.menu{
+     box-shadow: 0 0 10px 0 rgba(0, 0, 0,0.4);
+     position: absolute;
+     top: 45px;
+     width: 200px;
+     visibility: hidden;
+     transform: 0.1;
+     opacity: 0;
+     transition: all 0.4s ease;
+
+}
+.menu ul{
+    padding: 0 5px;
+}
+.menu ul li{
+    list-style: none;
+    margin-top: 5px;
+}
+.menu ul li span{
+    margin-left: 10px;
+}
+.fa-instagram{
+    color: red;
+}
+.fa-linkedin{
+    color: rgb(37, 37, 149);
+}
+.fa-facebook{
+    color: rgb(16, 16, 80);
+}
+.fa-square-twitter{
+    color: rgb(71, 159, 159);
+}
+.select:hover + .menu{
+visibility: visible;
+ transform: 1;
+     opacity: 1;
+}
+
+</style>
+<body>
+    
+<div class="container">
+
+    <div class="dropdown">
+        <div class="select">
+            <span>Select</span>
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </div>
+        <div class="menu">
+            <ul>
+                <li><i class="fa-brands fa-github"></i><span>Github</span></li>
+                <li><i class="fa-brands fa-instagram"></i><span>Instagrame</span></li>
+                <li><i class="fa-brands fa-linkedin"></i><span>Linkdin</span></li>
+                <li><i class="fa-brands fa-facebook"></i><span>facebook</span></li>
+                <li><i class="fa-brands fa-square-twitter"></i><span>Twitter</span></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+
+</body>
+</html>
